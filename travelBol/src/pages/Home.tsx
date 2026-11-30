@@ -17,6 +17,9 @@ function Home() {
       </Helmet>
 
       <h1>TravelBol</h1>
+      <p style={{ fontSize: '1rem', color: 'var(--text-h)', marginBottom: 24 }}>
+        David Hassan Lopez Olivares
+      </p>
 
       <img
         src={travel}
